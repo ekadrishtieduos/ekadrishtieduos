@@ -50,6 +50,6 @@ The platform is designed with scalability, security, automation, and AI-powered 
 
 ### Empowering Education Through Technology
 
-Made with ❤️ for the Education Community
+Made with ❤️ for the Education Community & Made in ❤️ India 🇮🇳 
 
 </div>
