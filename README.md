@@ -12,7 +12,7 @@ Modern, scalable, and AI-powered Education Operating System built for **Schools,
 
 <p>
   <a href="https://www.eka-drishti.com" target="_blank" rel="noopener noreferrer">
-    🌐 Visit Website
+    🌐 Eka-Drishti.com
   </a>
 </p>
 
